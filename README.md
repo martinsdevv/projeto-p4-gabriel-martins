@@ -4,7 +4,8 @@
 **[P4-ETAPA-02] Contrato semântico e testes** — ver [`testes/casos.md`](testes/casos.md)  
 **[P4-ETAPA-03] Implementação imperativa** — ver [`imperativo/`](imperativo/) e [`imperativo/DECISOES.md`](imperativo/DECISOES.md)  
 **[P4-ETAPA-04] Implementação orientada a objetos** — ver [`poo/`](poo/) e [`poo/reflexão.md`](poo/reflexão.md)  
-**[P4-ETAPA-06] Implementação funcional** — ver [`funcional/`](funcional/) e [`funcional/reflexão.md`](funcional/reflexão.md)
+**[P4-ETAPA-06] Implementação funcional** — ver [`funcional/`](funcional/) e [`funcional/reflexão.md`](funcional/reflexão.md)  
+**[P4-ETAPA-07] Implementação lógica** — ver [`logico/`](logico/) e [`logico/README.md`](logico/README.md)
 
 ## Etapas
 
@@ -15,6 +16,7 @@
 | `[P4-ETAPA-03]` | Solução no paradigma imperativo | [`imperativo/`](imperativo/) |
 | `[P4-ETAPA-04]` | Solução no paradigma orientado a objetos | [`poo/`](poo/) |
 | `[P4-ETAPA-06]` | Solução no paradigma funcional | [`funcional/`](funcional/) |
+| `[P4-ETAPA-07]` | Solução no paradigma lógico (Prolog) | [`logico/`](logico/) |
 
 A Etapa 2 congela **o que** o sistema deve fazer, com casos reutilizáveis nas quatro implementações. A especificação da Etapa 1 permanece como descrição do problema.
 
@@ -132,6 +134,33 @@ chmod +x rodar.sh
 ```
 
 Entrada inválida termina com código 1. Partida formada ou nenhuma partida termina com código 0.
+
+## Testes do modelo lógico
+
+A solução em SWI-Prolog está em [`logico/`](logico/). A documentação do paradigma, dos módulos e das 12 consultas está em [`logico/README.md`](logico/README.md). Os comandos abaixo são rodados de dentro de `logico/`, usando os mesmos arquivos de [`testes/`](testes/).
+
+No Windows:
+
+```text
+.\rodar.bat ..\testes\n01.txt
+.\rodar.bat -relatorio ..\testes
+.\rodar.bat testes
+.\rodar.bat consultas
+.\rodar.bat repl
+```
+
+No Linux, na primeira vez, libera a execução:
+
+```text
+chmod +x rodar.sh
+./rodar.sh ../testes/n01.txt
+./rodar.sh -relatorio ../testes
+./rodar.sh testes
+./rodar.sh consultas
+./rodar.sh repl
+```
+
+Sem argumentos (`.\rodar.bat` ou `./rodar.sh`), o script abre um menu interativo. Entrada inválida termina com código 1. Partida formada ou nenhuma partida termina com código 0.
 
 ## Sobre o projeto
 
