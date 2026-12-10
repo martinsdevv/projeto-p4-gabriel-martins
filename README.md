@@ -6,7 +6,7 @@
 **[P4-ETAPA-04] Implementação orientada a objetos** — ver [`poo/`](poo/) e [`poo/reflexão.md`](poo/reflexão.md)  
 **[P4-ETAPA-06] Implementação funcional** — ver [`funcional/`](funcional/) e [`funcional/reflexão.md`](funcional/reflexão.md)  
 **[P4-ETAPA-07] Implementação lógica** — ver [`logico/`](logico/) e [`logico/README.md`](logico/README.md)  
-**[P4-ETAPA-08] Comparação entre funcional e lógico** — ver [`docs/comparacao-funcional-logico.md`](docs/comparacao-funcional-logico.md)
+**[P4-ETAPA-08] Comparação entre funcional e lógico** — ver [`comparacao-funcional-logico/`](comparacao-funcional-logico/) e [`comparacao-funcional-logico/README.md`](comparacao-funcional-logico/README.md)
 
 ## Etapas
 
@@ -18,7 +18,7 @@
 | `[P4-ETAPA-04]` | Solução no paradigma orientado a objetos | [`poo/`](poo/) |
 | `[P4-ETAPA-06]` | Solução no paradigma funcional | [`funcional/`](funcional/) |
 | `[P4-ETAPA-07]` | Solução no paradigma lógico (Prolog) | [`logico/`](logico/) |
-| `[P4-ETAPA-08]` | Comparação entre funcional e lógico | [`docs/comparacao-funcional-logico.md`](docs/comparacao-funcional-logico.md) |
+| `[P4-ETAPA-08]` | Comparação entre funcional e lógico | [`comparacao-funcional-logico/`](comparacao-funcional-logico/) |
 
 A Etapa 2 congela **o que** o sistema deve fazer, com casos reutilizáveis nas quatro implementações. A especificação da Etapa 1 permanece como descrição do problema.
 
